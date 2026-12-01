@@ -4,6 +4,7 @@
 
 <h1 align="center">Terraform Hetzner Modules</h1>
 <p align="center"><em>Reusable, cost-efficient, and production-ready Terraform modules for Hetzner Cloud.</em></p>
+<p align="center">Maintained by <a href="https://clouddrove.com/open-source">CloudDrove</a>: 200+ open-source Terraform modules for AWS, Azure, GCP, DigitalOcean, Cloudflare and Hetzner Cloud.</p>
 
 <p align="center">
 
